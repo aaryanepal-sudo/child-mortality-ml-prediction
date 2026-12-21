@@ -1,0 +1,8 @@
+data_backup/
+data/Female_lfp_clean.csv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
