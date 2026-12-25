@@ -1,130 +1,41 @@
-
 # Predicting Under-Five Mortality Using Machine Learning
 
-## Research Question
-
-Do nonlinear machine learning methods and socioeconomic indicators improve one-year-ahead predictions of under-five mortality in developing countries beyond historical mortality trends?
+**Aarya Nepal | Advanced Data Analytics | HEC Lausanne | December 2026**
 
 ## Project Overview
 
-This project compares persistence, linear regression, and random forest models for predicting under-five mortality using World Bank data.
+This project investigates whether nonlinear machine learning methods and socioeconomic indicators improve one-year-ahead predictions of under-five mortality in developing countries. Persistence, linear regression and random forests are compared using fixed-window and expanding-window evaluations, complemented by sensitivity analysis.
 
-The objective is to determine whether nonlinear methods and socioeconomic indicators improve predictive accuracy beyond a simple model based on historical mortality.
+## Installation
 
-## Data
-
-**Source:** World Bank World Development Indicators (WDI).
-
-The main dataset covers 127 developing countries from 2010 to 2023.
-
-Variables include:
-- Under-five mortality (deaths per 1,000 live births)
-- GDP per capita
-- Access to basic sanitation
-- Access to electricity
-- Health expenditure per capita
-- Urbanization
-
-Female secondary education was initially collected but excluded from modelling because of substantial missing data.
-
-**Dataset sizes:**
-- Original observations: 1,834
-- Cleaned observations: 1,704
-- Lagged modelling observations: 1,577
-
-## Models
-
-Five models are compared:
-
-1. Persistence baseline
-2. Linear regression using lagged mortality only
-3. Linear regression using lagged mortality and socioeconomic predictors
-4. Random forest using lagged mortality only
-5. Random forest using lagged mortality and socioeconomic predictors
-
-**Training period:** 2011–2019  
-**Exploratory testing period:** 2020–2023
-
-Random forest hyperparameters were selected using a chronological validation split within the training period.
-
-A separate retrospective evaluation predicts 2024 mortality for 113 matched countries using 2023 predictors.
-
-## Main Results
-
-2024 evaluation results:
-
-| Model | MAE |
-|---|---:|
-| Persistence baseline | 1.266 |
-| Linear regression — mortality only | 0.590 |
-| Linear regression — all predictors | 0.677 |
-| Random forest — mortality only | 0.730 |
-| Random forest — all predictors | 0.803 |
-
-The mortality-only linear regression model achieved the lowest mean absolute error.
-
-Adding socioeconomic indicators or using random forests did not improve 2024 MAE relative to this simpler linear model.
-
-## Project Structure
-
-- `01_get_data.ipynb`: World Bank data acquisition
-- `02_clean.ipynb`: Data cleaning and preparation
-- `03_models.ipynb`: Model training and evaluation
-- `04_evaluate_2024.ipynb`: Retrospective 2024 evaluation
-- `data/`: Input and processed datasets
-- `figures/`: Generated figures
-- `results/`: Evaluation results and predictions
-- `requirements.txt`: Python dependencies
-- `paper.pdf`: Research paper
-- `.gitignore`: Excludes temporary files and checkpoints
-
-## Reproducing the Analysis
-
-**Python version:** 3.12.12
-
-**Computing environment:** UNIL Nuvolos JupyterLab, using CPU-based computation.
-
-### 1. Install dependencies
-
-From the project directory, run:
+Clone the repository, open the project directory and install the dependencies using Python 3.12:
 
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-### 2. Run the notebooks
+## Reproduction
 
-Open JupyterLab from the project directory and execute the notebooks in numerical order:
+Open JupyterLab from the repository directory. Restart the kernel and run each notebook in the following order:
 
-1. `01_get_data.ipynb` — Acquire World Bank data.
-2. `02_clean.ipynb` — Prepare the cleaned datasets.
-3. `03_models.ipynb` — Train models and generate evaluation results.
-4. `04_evaluate_2024.ipynb` — Reproduce the 2024 evaluation.
+1. `01_get_data.ipynb` — Data acquisition
+2. `02_clean.ipynb` — Data preparation
+3. `03_models.ipynb` — Model estimation and evaluation
+4. `04_evaluate_2024.ipynb` — 2024 evaluation
+5. `05_rolling_evaluation.ipynb` — Expanding-window and sensitivity analysis
 
-For each notebook, select **Kernel → Restart Kernel and Run All Cells**.
+To reproduce the reported results using the supplied data snapshot, run notebooks 03–05. Fresh downloads may reflect subsequent data revisions.
 
-The repository includes saved datasets, so the modelling and evaluation stages do not require downloading the historical data again.
+## Runtime and Outputs
 
-The acquisition stage requires internet access to the World Bank API. API availability and subsequent data revisions may affect exact replication of newly downloaded datasets.
+Estimated runtime: 10–20 minutes on CPU using UNIL Nuvolos (not formally timed). No GPU is required.
 
-### 3. Expected outputs
+The notebooks generate datasets, evaluation tables, predictions and figures in `data/`, `results/` and `figures/`.
 
-The analysis produces cleaned and lagged datasets, model evaluation tables, country-level predictions, and diagnostic figures.
+## Data Source
 
-Outputs are stored in the `data/`, `results/`, and `figures/` directories.
+[World Bank World Development Indicators](https://databank.worldbank.org/source/world-development-indicators), covering 127 developing countries over 2010–2023 and 113 countries in the 2024 evaluation. See the [data terms of use](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets).
 
-### 4. Runtime
+## Tools
 
-The analysis was developed and executed in UNIL Nuvolos JupyterLab.
-
-Approximate total runtime: **[insert measured runtime]**. This depends on World Bank API response times and the computing environment.
-
-## Limitations
-
-The 2024 evaluation is retrospective rather than a real-time forecast.
-
-The analysis evaluates predictive performance rather than causal relationships.
-
-The sample is restricted to countries with available observations for the required variables.
-
-Unusual country-year observations, including Libya in 2024, can substantially influence aggregate prediction errors.
+Python, pandas, NumPy, scikit-learn, Matplotlib, JupyterLab, GitHub and Overleaf. ChatGPT (OpenAI) assisted with coding, debugging, methodological clarification and language editing.
