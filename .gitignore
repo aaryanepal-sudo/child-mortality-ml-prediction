@@ -1,8 +1,6 @@
-data_backup/
-data/Female_lfp_clean.csv/
-.ipynb_checkpoints/
 __pycache__/
-*.pyc
-.DS_Store
+.ipynb_checkpoints/
 .venv/
-venv/
+.DS_Store
+.vscode/
+05_reproducibility.ipynb
