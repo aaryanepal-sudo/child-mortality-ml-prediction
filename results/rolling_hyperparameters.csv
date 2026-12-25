@@ -1,0 +1,11 @@
+year,model,validation_MAE,max_depth,min_samples_leaf,n_estimators
+2020,Random forest: mortality only,1.4119876065915729,10.0,5,200
+2020,Random forest: all predictors,1.4056224620764894,,2,200
+2021,Random forest: mortality only,1.3757484455049345,10.0,2,100
+2021,Random forest: all predictors,1.4004630142658272,,2,200
+2022,Random forest: mortality only,0.9591827733926922,10.0,10,200
+2022,Random forest: all predictors,0.8957068460625397,10.0,2,200
+2023,Random forest: mortality only,2.1932332344879555,,5,200
+2023,Random forest: all predictors,2.0430069261745487,,5,200
+2024,Random forest: mortality only,2.4894950453563784,,5,100
+2024,Random forest: all predictors,2.434751904764712,10.0,2,100
