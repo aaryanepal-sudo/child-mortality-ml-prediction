@@ -28,7 +28,7 @@ To reproduce the reported results using the supplied data snapshot, run notebook
 
 ## Runtime and Outputs
 
-Estimated runtime: 10–20 minutes on CPU using UNIL Nuvolos (not formally timed). No GPU is required.
+Estimated runtime: 10–20 minutes on CPU using UNIL Nuvolos (not formally timed).
 
 The notebooks generate datasets, evaluation tables, predictions and figures in `data/`, `results/` and `figures/`.
 
