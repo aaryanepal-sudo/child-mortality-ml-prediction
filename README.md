@@ -39,3 +39,9 @@ The notebooks generate datasets, evaluation tables, predictions and figures in `
 ## Tools
 
 Python, pandas, NumPy, scikit-learn, Matplotlib, JupyterLab, GitHub and Overleaf. ChatGPT (OpenAI) assisted with coding, debugging, methodological clarification and language editing.
+
+## Recorded Presentation
+
+The final recorded presentation (12 minutes 56 seconds) is available here:
+
+[Watch the recorded presentation on Google Drive](https://drive.google.com/drive/folders/1luuDqw7bcp3Goec510TXqll0n5XyS9RD?dmr=1&ec=wgc-drive-hero-goto)
