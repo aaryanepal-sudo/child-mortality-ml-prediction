@@ -2,7 +2,7 @@
 
 **Aarya Nepal | Advanced Data Analytics | HEC Lausanne | December 2026**
 
-### 🎥 Watch the Recorded Presentation
+### Watch the Recorded Presentation
 
 [▶ Watch the Final Presentation ](https://drive.google.com/file/d/15W3Ln6aXx6f6Ko8U1YQsJUGhdJ66Aucm/view?usp=sharing)
 
