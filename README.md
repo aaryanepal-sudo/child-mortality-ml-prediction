@@ -42,6 +42,6 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, JupyterLab, GitHub and Overleaf
 
 ## Recorded Presentation
 
-The final recorded presentation (12 minutes 56 seconds) is available here:
+The final recorded presentation  is available here:
 
-[Watch the recorded presentation on Google Drive](https://drive.google.com/drive/folders/1luuDqw7bcp3Goec510TXqll0n5XyS9RD?dmr=1&ec=wgc-drive-hero-goto)
+[Watch the recorded presentation on Google Drive](https://drive.google.com/file/d/15W3Ln6aXx6f6Ko8U1YQsJUGhdJ66Aucm/view)
