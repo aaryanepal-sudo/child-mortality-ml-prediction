@@ -2,6 +2,10 @@
 
 **Aarya Nepal | Advanced Data Analytics | HEC Lausanne | December 2026**
 
+### 🎥 Watch the Recorded Presentation
+
+[▶ Watch the Final Presentation ](https://drive.google.com/file/d/15W3Ln6aXx6f6Ko8U1YQsJUGhdJ66Aucm/view?usp=sharing)
+
 ## Project Overview
 
 This project investigates whether nonlinear machine learning methods and socioeconomic indicators improve one-year-ahead predictions of under-five mortality in developing countries. Persistence, linear regression and random forests are compared using fixed-window and expanding-window evaluations, complemented by sensitivity analysis.
